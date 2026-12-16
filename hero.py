@@ -11,3 +11,7 @@ def fight():
 
 def say():
     print(hero_name, "вигукує: «До бою!»")
+
+
+def dance():
+    print(hero_name, "танцює.")
