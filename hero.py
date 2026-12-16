@@ -19,3 +19,7 @@ def dance():
 
 def defend():
     print(hero_name, "піднімає щит.")
+
+
+def rest():
+    print(hero_name, "відпочиває.")
