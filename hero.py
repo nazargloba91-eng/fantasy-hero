@@ -7,3 +7,7 @@ def run():
 
 def fight():
     print(hero_name, "атакує мечем.")
+
+
+def say():
+    print(hero_name, "вигукує: «До бою!»")
