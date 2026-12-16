@@ -23,3 +23,11 @@ def defend():
 
 def rest():
     print(hero_name, "відпочиває.")
+
+
+run()
+fight()
+say()
+dance()
+defend()
+rest()
