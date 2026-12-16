@@ -15,3 +15,7 @@ def say():
 
 def dance():
     print(hero_name, "танцює.")
+
+
+def defend():
+    print(hero_name, "піднімає щит.")
